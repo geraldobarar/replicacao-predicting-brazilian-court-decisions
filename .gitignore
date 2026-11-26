@@ -1,0 +1,9 @@
+# artigo e referências ficam fora do repositório
+artigo/
+referencias/
+
+# logs de execução e caches
+resultados/log_*.txt
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

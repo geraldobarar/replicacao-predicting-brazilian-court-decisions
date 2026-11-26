@@ -1,0 +1,32 @@
+{
+ "n_documentos": 4043,
+ "rotulos": {
+  "não provido": 2415,
+  "parcialmente provido": 866,
+  "provido": 762
+ },
+ "palavras_media": 119.0,
+ "palavras_mediana": 88,
+ "palavras_p90": 224,
+ "palavras_max": 1400,
+ "data_min": "2018-12-14",
+ "data_max": "2019-04-03",
+ "orgaos_julgadores": {
+  "3ª Câmara Cível": 1217,
+  "Câmara Criminal": 1064,
+  "2ª Câmara Cível": 1047,
+  "1ª Câmara Cível": 660,
+  "Tribunal Pleno": 46,
+  "Seção Especializada Cível": 9
+ },
+ "vocabulario_tfidf": 13258,
+ "documentos_com_expressao_resultado": 1629,
+ "ambiente": {
+  "python": "3.10.12",
+  "sistema": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "cpus": 4,
+  "sklearn": "1.7.2",
+  "xgboost": "3.2.0",
+  "nltk": "3.10.4"
+ }
+}

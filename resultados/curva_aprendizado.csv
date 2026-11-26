@@ -1,0 +1,22 @@
+modelo,fracao_treino,n_treino,f1_macro_media,f1_macro_dp
+Regressão logística,0.05,161,0.5122,0.0261
+Regressão logística,0.1,323,0.5564,0.0345
+Regressão logística,0.2,647,0.6133,0.0132
+Regressão logística,0.4,1294,0.6465,0.0148
+Regressão logística,0.6,1941,0.6682,0.0109
+Regressão logística,0.8,2588,0.6809,0.0084
+Regressão logística,1.0,3235,0.6893,0.0155
+SVM (RBF),0.05,161,0.4795,0.0292
+SVM (RBF),0.1,323,0.5294,0.0331
+SVM (RBF),0.2,647,0.5848,0.0179
+SVM (RBF),0.4,1294,0.6262,0.0175
+SVM (RBF),0.6,1941,0.652,0.0153
+SVM (RBF),0.8,2588,0.6715,0.0089
+SVM (RBF),1.0,3235,0.6853,0.0164
+Random Forest (sem limite de profundidade),0.05,161,0.3814,0.0384
+Random Forest (sem limite de profundidade),0.1,323,0.4641,0.0547
+Random Forest (sem limite de profundidade),0.2,647,0.5231,0.0224
+Random Forest (sem limite de profundidade),0.4,1294,0.5926,0.0286
+Random Forest (sem limite de profundidade),0.6,1941,0.6233,0.0233
+Random Forest (sem limite de profundidade),0.8,2588,0.6322,0.0201
+Random Forest (sem limite de profundidade),1.0,3235,0.6479,0.0229

@@ -1,0 +1,4 @@
+pre_processamento,vocabulario,f1_macro_media,f1_macro_dp,acuracia_media
+"Porter (inglês, como no artigo)",13258,0.6844,0.0147,0.7576
+RSLP (português),10783,0.6777,0.0048,0.7522
+sem stemmer,14030,0.687,0.0107,0.7584

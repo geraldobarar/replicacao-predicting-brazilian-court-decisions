@@ -1,0 +1,722 @@
+{
+ "cenario1_original_Classe majoritária": {
+  "classes": [
+   "no",
+   "partial",
+   "yes"
+  ],
+  "matriz": [
+   [
+    2415,
+    0,
+    0
+   ],
+   [
+    866,
+    0,
+    0
+   ],
+   [
+    762,
+    0,
+    0
+   ]
+  ]
+ },
+ "cenario1_original_Regressão logística": {
+  "classes": [
+   "no",
+   "partial",
+   "yes"
+  ],
+  "matriz": [
+   [
+    1993,
+    227,
+    195
+   ],
+   [
+    205,
+    553,
+    108
+   ],
+   [
+    197,
+    129,
+    436
+   ]
+  ]
+ },
+ "cenario1_original_XGBoost": {
+  "classes": [
+   "no",
+   "partial",
+   "yes"
+  ],
+  "matriz": [
+   [
+    2249,
+    110,
+    56
+   ],
+   [
+    333,
+    458,
+    75
+   ],
+   [
+    358,
+    77,
+    327
+   ]
+  ]
+ },
+ "cenario1_mascarado_Classe majoritária": {
+  "classes": [
+   "no",
+   "partial",
+   "yes"
+  ],
+  "matriz": [
+   [
+    2415,
+    0,
+    0
+   ],
+   [
+    866,
+    0,
+    0
+   ],
+   [
+    762,
+    0,
+    0
+   ]
+  ]
+ },
+ "cenario1_mascarado_Regressão logística": {
+  "classes": [
+   "no",
+   "partial",
+   "yes"
+  ],
+  "matriz": [
+   [
+    1924,
+    242,
+    249
+   ],
+   [
+    224,
+    532,
+    110
+   ],
+   [
+    255,
+    122,
+    385
+   ]
+  ]
+ },
+ "cenario1_mascarado_XGBoost": {
+  "classes": [
+   "no",
+   "partial",
+   "yes"
+  ],
+  "matriz": [
+   [
+    2222,
+    125,
+    68
+   ],
+   [
+    380,
+    431,
+    55
+   ],
+   [
+    444,
+    75,
+    243
+   ]
+  ]
+ },
+ "cenario3_original_Classe majoritária": {
+  "classes": [
+   "no",
+   "yes"
+  ],
+  "matriz": [
+   [
+    2415,
+    0
+   ],
+   [
+    1628,
+    0
+   ]
+  ]
+ },
+ "cenario3_original_Regressão logística": {
+  "classes": [
+   "no",
+   "yes"
+  ],
+  "matriz": [
+   [
+    1996,
+    419
+   ],
+   [
+    390,
+    1238
+   ]
+  ]
+ },
+ "cenario3_original_XGBoost": {
+  "classes": [
+   "no",
+   "yes"
+  ],
+  "matriz": [
+   [
+    2144,
+    271
+   ],
+   [
+    551,
+    1077
+   ]
+  ]
+ },
+ "cenario3_mascarado_Classe majoritária": {
+  "classes": [
+   "no",
+   "yes"
+  ],
+  "matriz": [
+   [
+    2415,
+    0
+   ],
+   [
+    1628,
+    0
+   ]
+  ]
+ },
+ "cenario3_mascarado_Regressão logística": {
+  "classes": [
+   "no",
+   "yes"
+  ],
+  "matriz": [
+   [
+    1929,
+    486
+   ],
+   [
+    453,
+    1175
+   ]
+  ]
+ },
+ "cenario3_mascarado_XGBoost": {
+  "classes": [
+   "no",
+   "yes"
+  ],
+  "matriz": [
+   [
+    2093,
+    322
+   ],
+   [
+    652,
+    976
+   ]
+  ]
+ },
+ "cenario1_original_Gaussian NB": {
+  "classes": [
+   "no",
+   "partial",
+   "yes"
+  ],
+  "matriz": [
+   [
+    1525,
+    450,
+    440
+   ],
+   [
+    341,
+    355,
+    170
+   ],
+   [
+    352,
+    106,
+    304
+   ]
+  ]
+ },
+ "cenario1_original_Árvore de decisão": {
+  "classes": [
+   "no",
+   "partial",
+   "yes"
+  ],
+  "matriz": [
+   [
+    1952,
+    238,
+    225
+   ],
+   [
+    262,
+    478,
+    126
+   ],
+   [
+    252,
+    137,
+    373
+   ]
+  ]
+ },
+ "cenario1_original_SVM (RBF)": {
+  "classes": [
+   "no",
+   "partial",
+   "yes"
+  ],
+  "matriz": [
+   [
+    2178,
+    130,
+    107
+   ],
+   [
+    274,
+    509,
+    83
+   ],
+   [
+    274,
+    103,
+    385
+   ]
+  ]
+ },
+ "cenario1_original_Random Forest (prof. máx. 5, como no artigo)": {
+  "classes": [
+   "no",
+   "partial",
+   "yes"
+  ],
+  "matriz": [
+   [
+    2414,
+    1,
+    0
+   ],
+   [
+    793,
+    73,
+    0
+   ],
+   [
+    760,
+    1,
+    1
+   ]
+  ]
+ },
+ "cenario1_original_Random Forest (sem limite de profundidade)": {
+  "classes": [
+   "no",
+   "partial",
+   "yes"
+  ],
+  "matriz": [
+   [
+    2308,
+    75,
+    32
+   ],
+   [
+    401,
+    425,
+    40
+   ],
+   [
+    404,
+    67,
+    291
+   ]
+  ]
+ },
+ "cenario1_original_MLP (1 camada oculta)": {
+  "classes": [
+   "no",
+   "partial",
+   "yes"
+  ],
+  "matriz": [
+   [
+    2134,
+    153,
+    128
+   ],
+   [
+    298,
+    486,
+    82
+   ],
+   [
+    293,
+    106,
+    363
+   ]
+  ]
+ },
+ "cenario1_mascarado_Gaussian NB": {
+  "classes": [
+   "no",
+   "partial",
+   "yes"
+  ],
+  "matriz": [
+   [
+    1524,
+    449,
+    442
+   ],
+   [
+    340,
+    357,
+    169
+   ],
+   [
+    352,
+    106,
+    304
+   ]
+  ]
+ },
+ "cenario1_mascarado_Árvore de decisão": {
+  "classes": [
+   "no",
+   "partial",
+   "yes"
+  ],
+  "matriz": [
+   [
+    1862,
+    290,
+    263
+   ],
+   [
+    291,
+    447,
+    128
+   ],
+   [
+    309,
+    106,
+    347
+   ]
+  ]
+ },
+ "cenario1_mascarado_SVM (RBF)": {
+  "classes": [
+   "no",
+   "partial",
+   "yes"
+  ],
+  "matriz": [
+   [
+    2139,
+    129,
+    147
+   ],
+   [
+    289,
+    498,
+    79
+   ],
+   [
+    335,
+    95,
+    332
+   ]
+  ]
+ },
+ "cenario1_mascarado_Random Forest (prof. máx. 5, como no artigo)": {
+  "classes": [
+   "no",
+   "partial",
+   "yes"
+  ],
+  "matriz": [
+   [
+    2414,
+    1,
+    0
+   ],
+   [
+    791,
+    75,
+    0
+   ],
+   [
+    760,
+    2,
+    0
+   ]
+  ]
+ },
+ "cenario1_mascarado_Random Forest (sem limite de profundidade)": {
+  "classes": [
+   "no",
+   "partial",
+   "yes"
+  ],
+  "matriz": [
+   [
+    2285,
+    90,
+    40
+   ],
+   [
+    419,
+    419,
+    28
+   ],
+   [
+    475,
+    62,
+    225
+   ]
+  ]
+ },
+ "cenario1_mascarado_MLP (1 camada oculta)": {
+  "classes": [
+   "no",
+   "partial",
+   "yes"
+  ],
+  "matriz": [
+   [
+    2109,
+    160,
+    146
+   ],
+   [
+    320,
+    466,
+    80
+   ],
+   [
+    341,
+    111,
+    310
+   ]
+  ]
+ },
+ "cenario3_original_Gaussian NB": {
+  "classes": [
+   "no",
+   "yes"
+  ],
+  "matriz": [
+   [
+    1351,
+    1064
+   ],
+   [
+    498,
+    1130
+   ]
+  ]
+ },
+ "cenario3_original_Árvore de decisão": {
+  "classes": [
+   "no",
+   "yes"
+  ],
+  "matriz": [
+   [
+    1941,
+    474
+   ],
+   [
+    473,
+    1155
+   ]
+  ]
+ },
+ "cenario3_original_SVM (RBF)": {
+  "classes": [
+   "no",
+   "yes"
+  ],
+  "matriz": [
+   [
+    2161,
+    254
+   ],
+   [
+    441,
+    1187
+   ]
+  ]
+ },
+ "cenario3_original_Random Forest (prof. máx. 5, como no artigo)": {
+  "classes": [
+   "no",
+   "yes"
+  ],
+  "matriz": [
+   [
+    2395,
+    20
+   ],
+   [
+    1386,
+    242
+   ]
+  ]
+ },
+ "cenario3_original_Random Forest (sem limite de profundidade)": {
+  "classes": [
+   "no",
+   "yes"
+  ],
+  "matriz": [
+   [
+    2214,
+    201
+   ],
+   [
+    514,
+    1114
+   ]
+  ]
+ },
+ "cenario3_original_MLP (1 camada oculta)": {
+  "classes": [
+   "no",
+   "yes"
+  ],
+  "matriz": [
+   [
+    2058,
+    357
+   ],
+   [
+    447,
+    1181
+   ]
+  ]
+ },
+ "cenario3_mascarado_Gaussian NB": {
+  "classes": [
+   "no",
+   "yes"
+  ],
+  "matriz": [
+   [
+    1352,
+    1063
+   ],
+   [
+    497,
+    1131
+   ]
+  ]
+ },
+ "cenario3_mascarado_Árvore de decisão": {
+  "classes": [
+   "no",
+   "yes"
+  ],
+  "matriz": [
+   [
+    1824,
+    591
+   ],
+   [
+    596,
+    1032
+   ]
+  ]
+ },
+ "cenario3_mascarado_SVM (RBF)": {
+  "classes": [
+   "no",
+   "yes"
+  ],
+  "matriz": [
+   [
+    2110,
+    305
+   ],
+   [
+    507,
+    1121
+   ]
+  ]
+ },
+ "cenario3_mascarado_Random Forest (prof. máx. 5, como no artigo)": {
+  "classes": [
+   "no",
+   "yes"
+  ],
+  "matriz": [
+   [
+    2394,
+    21
+   ],
+   [
+    1413,
+    215
+   ]
+  ]
+ },
+ "cenario3_mascarado_Random Forest (sem limite de profundidade)": {
+  "classes": [
+   "no",
+   "yes"
+  ],
+  "matriz": [
+   [
+    2156,
+    259
+   ],
+   [
+    620,
+    1008
+   ]
+  ]
+ },
+ "cenario3_mascarado_MLP (1 camada oculta)": {
+  "classes": [
+   "no",
+   "yes"
+  ],
+  "matriz": [
+   [
+    2025,
+    390
+   ],
+   [
+    487,
+    1141
+   ]
+  ]
+ }
+}
