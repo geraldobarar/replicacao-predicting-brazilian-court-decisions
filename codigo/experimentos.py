@@ -447,11 +447,19 @@ def etapa_curva_aprendizado(df, melhores_params, rapido=False):
     return tab
 
 
-def etapa_validacao_temporal(df, melhores_params, rapido=False):
-    """Treina com os 80% mais antigos e testa nos 20% mais recentes (cenários 1 e 3)."""
+def etapa_validacao_temporal(df, rapido=False):
+    """Treina com os 80% mais antigos e testa nos 20% mais recentes (cenários 1 e 3).
+
+    Aqui a busca em grade é refeita só dentro dos 80% mais antigos (3 folds), para que
+    as decisões do teste não participem de nenhuma escolha. Nas tabelas principais
+    seguimos o protocolo dos autores, mas essa etapa é nossa, então não há motivo
+    para carregar o mesmo problema. No texto mascarado reutilizamos os hiperparâmetros
+    escolhidos no texto original do mesmo cenário, como nas outras etapas.
+    """
     modelos = definir_modelos(rapido)
     linhas = []
     for cenario in ([1, 3] if not rapido else [1]):
+        params_cenario = {}
         for versao, coluna in [("original", "texto_proc"), ("mascarado", "texto_proc_mascarado")]:
             textos, y, d = montar_cenario(df, cenario, coluna)
             ordem = np.argsort(d["data_publicacao"].values, kind="stable")
@@ -462,16 +470,24 @@ def etapa_validacao_temporal(df, melhores_params, rapido=False):
             y_cod = le.transform(y)
             vet = TfidfVectorizer()
             Xtr, Xte = vet.fit_transform(textos[treino]), vet.transform(textos[teste])
-            for nome in modelos:
-                modelo = melhores_params.get((cenario, nome), (definir_modelos(rapido)[nome][0], {}))[0]
+            for nome, (base, grade) in modelos.items():
+                t0 = time.time()
+                if versao == "original":
+                    _, params = ajustar_hiperparametros(nome, base, grade, Xtr, y_cod[treino], rapido)
+                    params_cenario[nome] = params
+                else:
+                    params = params_cenario[nome]
+                modelo = clone(base).set_params(**params) if params else clone(base)
                 Xa, Xb = (Xtr.toarray(), Xte.toarray()) if nome in DENSOS else (Xtr, Xte)
                 modelo.fit(Xa, y_cod[treino])
                 pred = modelo.predict(Xb)
                 linhas.append({"cenario": cenario, "versao": versao, "modelo": nome,
                                "n_treino": len(treino), "n_teste": len(teste), "data_corte": str(data_corte),
                                "f1_macro": round(f1_score(y_cod[teste], pred, average="macro"), 4),
-                               "acuracia": round(accuracy_score(y_cod[teste], pred), 4)})
-                log(f"  temporal cen.{cenario} {versao:9s} {nome:45s} F1 {linhas[-1]['f1_macro']:.4f}")
+                               "acuracia": round(accuracy_score(y_cod[teste], pred), 4),
+                               "hiperparametros": json.dumps(params, default=str)})
+                log(f"  temporal cen.{cenario} {versao:9s} {nome:45s} F1 {linhas[-1]['f1_macro']:.4f}  "
+                    f"({time.time() - t0:.0f}s) {params}")
             dist_teste = pd.Series(y[teste]).value_counts(normalize=True).round(3).to_dict()
             log(f"  distribuição no teste temporal (cen.{cenario}): {dist_teste}")
     tab = pd.DataFrame(linhas)
@@ -555,7 +571,7 @@ def main():
     if "curva" in args.etapas:
         etapa_curva_aprendizado(df, melhores, args.rapido)
     if "temporal" in args.etapas:
-        etapa_validacao_temporal(df, melhores, args.rapido)
+        etapa_validacao_temporal(df, args.rapido)
     if "preproc" in args.etapas:
         etapa_preprocessamento(df, args.rapido)
 

@@ -76,44 +76,44 @@
 
 ## Validação temporal (treino nos 80% mais antigos, teste nos 20% mais recentes)
 
-|   cenario | versao    | modelo                                       |   n_treino |   n_teste | data_corte   |   f1_macro |   acuracia |
-|----------:|:----------|:---------------------------------------------|-----------:|----------:|:-------------|-----------:|-----------:|
-|         1 | original  | Classe majoritária                           |       3234 |       809 | 2019-03-21   |     0.2502 |     0.6007 |
-|         1 | original  | Gaussian NB                                  |       3234 |       809 | 2019-03-21   |     0.45   |     0.5093 |
-|         1 | original  | Árvore de decisão                            |       3234 |       809 | 2019-03-21   |     0.6161 |     0.6885 |
-|         1 | original  | SVM (RBF)                                    |       3234 |       809 | 2019-03-21   |     0.699  |     0.7701 |
-|         1 | original  | Random Forest (prof. máx. 5, como no artigo) |       3234 |       809 | 2019-03-21   |     0.3037 |     0.6193 |
-|         1 | original  | Random Forest (sem limite de profundidade)   |       3234 |       809 | 2019-03-21   |     0.6708 |     0.7713 |
-|         1 | original  | XGBoost                                      |       3234 |       809 | 2019-03-21   |     0.7132 |     0.78   |
-|         1 | original  | Regressão logística                          |       3234 |       809 | 2019-03-21   |     0.6987 |     0.7503 |
-|         1 | original  | MLP (1 camada oculta)                        |       3234 |       809 | 2019-03-21   |     0.6883 |     0.7577 |
-|         1 | mascarado | Classe majoritária                           |       3234 |       809 | 2019-03-21   |     0.2502 |     0.6007 |
-|         1 | mascarado | Gaussian NB                                  |       3234 |       809 | 2019-03-21   |     0.45   |     0.5093 |
-|         1 | mascarado | Árvore de decisão                            |       3234 |       809 | 2019-03-21   |     0.5859 |     0.6601 |
-|         1 | mascarado | SVM (RBF)                                    |       3234 |       809 | 2019-03-21   |     0.6652 |     0.7466 |
-|         1 | mascarado | Random Forest (prof. máx. 5, como no artigo) |       3234 |       809 | 2019-03-21   |     0.3017 |     0.6193 |
-|         1 | mascarado | Random Forest (sem limite de profundidade)   |       3234 |       809 | 2019-03-21   |     0.6286 |     0.7491 |
-|         1 | mascarado | XGBoost                                      |       3234 |       809 | 2019-03-21   |     0.6707 |     0.7577 |
-|         1 | mascarado | Regressão logística                          |       3234 |       809 | 2019-03-21   |     0.6517 |     0.7108 |
-|         1 | mascarado | MLP (1 camada oculta)                        |       3234 |       809 | 2019-03-21   |     0.6519 |     0.7379 |
-|         3 | original  | Classe majoritária                           |       3234 |       809 | 2019-03-21   |     0.3753 |     0.6007 |
-|         3 | original  | Gaussian NB                                  |       3234 |       809 | 2019-03-21   |     0.5771 |     0.5773 |
-|         3 | original  | Árvore de decisão                            |       3234 |       809 | 2019-03-21   |     0.734  |     0.7454 |
-|         3 | original  | SVM (RBF)                                    |       3234 |       809 | 2019-03-21   |     0.8072 |     0.8171 |
-|         3 | original  | Random Forest (prof. máx. 5, como no artigo) |       3234 |       809 | 2019-03-21   |     0.5314 |     0.665  |
-|         3 | original  | Random Forest (sem limite de profundidade)   |       3234 |       809 | 2019-03-21   |     0.8194 |     0.8319 |
-|         3 | original  | XGBoost                                      |       3234 |       809 | 2019-03-21   |     0.8191 |     0.8294 |
-|         3 | original  | Regressão logística                          |       3234 |       809 | 2019-03-21   |     0.8071 |     0.8133 |
-|         3 | original  | MLP (1 camada oculta)                        |       3234 |       809 | 2019-03-21   |     0.7943 |     0.801  |
-|         3 | mascarado | Classe majoritária                           |       3234 |       809 | 2019-03-21   |     0.3753 |     0.6007 |
-|         3 | mascarado | Gaussian NB                                  |       3234 |       809 | 2019-03-21   |     0.5771 |     0.5773 |
-|         3 | mascarado | Árvore de decisão                            |       3234 |       809 | 2019-03-21   |     0.7014 |     0.7132 |
-|         3 | mascarado | SVM (RBF)                                    |       3234 |       809 | 2019-03-21   |     0.7728 |     0.7849 |
-|         3 | mascarado | Random Forest (prof. máx. 5, como no artigo) |       3234 |       809 | 2019-03-21   |     0.5227 |     0.6601 |
-|         3 | mascarado | Random Forest (sem limite de profundidade)   |       3234 |       809 | 2019-03-21   |     0.7866 |     0.801  |
-|         3 | mascarado | XGBoost                                      |       3234 |       809 | 2019-03-21   |     0.7676 |     0.7812 |
-|         3 | mascarado | Regressão logística                          |       3234 |       809 | 2019-03-21   |     0.765  |     0.7726 |
-|         3 | mascarado | MLP (1 camada oculta)                        |       3234 |       809 | 2019-03-21   |     0.7755 |     0.7862 |
+|   cenario | versao    | modelo                                       |   n_treino |   n_teste | data_corte   |   f1_macro |   acuracia | hiperparametros                              |
+|----------:|:----------|:---------------------------------------------|-----------:|----------:|:-------------|-----------:|-----------:|:---------------------------------------------|
+|         1 | original  | Classe majoritária                           |       3234 |       809 | 2019-03-21   |     0.2502 |     0.6007 | {}                                           |
+|         1 | original  | Gaussian NB                                  |       3234 |       809 | 2019-03-21   |     0.45   |     0.5093 | {}                                           |
+|         1 | original  | Árvore de decisão                            |       3234 |       809 | 2019-03-21   |     0.6161 |     0.6885 | {"max_depth": null, "min_samples_split": 10} |
+|         1 | original  | SVM (RBF)                                    |       3234 |       809 | 2019-03-21   |     0.699  |     0.7701 | {"C": 10, "gamma": 0.1}                      |
+|         1 | original  | Random Forest (prof. máx. 5, como no artigo) |       3234 |       809 | 2019-03-21   |     0.3037 |     0.6193 | {"max_depth": 5}                             |
+|         1 | original  | Random Forest (sem limite de profundidade)   |       3234 |       809 | 2019-03-21   |     0.6708 |     0.7713 | {"min_samples_leaf": 1}                      |
+|         1 | original  | XGBoost                                      |       3234 |       809 | 2019-03-21   |     0.7231 |     0.7874 | {"learning_rate": 0.3, "max_depth": 3}       |
+|         1 | original  | Regressão logística                          |       3234 |       809 | 2019-03-21   |     0.6987 |     0.7503 | {"C": 10, "class_weight": "balanced"}        |
+|         1 | original  | MLP (1 camada oculta)                        |       3234 |       809 | 2019-03-21   |     0.6883 |     0.7577 | {"alpha": 0.0001}                            |
+|         1 | mascarado | Classe majoritária                           |       3234 |       809 | 2019-03-21   |     0.2502 |     0.6007 | {}                                           |
+|         1 | mascarado | Gaussian NB                                  |       3234 |       809 | 2019-03-21   |     0.45   |     0.5093 | {}                                           |
+|         1 | mascarado | Árvore de decisão                            |       3234 |       809 | 2019-03-21   |     0.5859 |     0.6601 | {"max_depth": null, "min_samples_split": 10} |
+|         1 | mascarado | SVM (RBF)                                    |       3234 |       809 | 2019-03-21   |     0.6652 |     0.7466 | {"C": 10, "gamma": 0.1}                      |
+|         1 | mascarado | Random Forest (prof. máx. 5, como no artigo) |       3234 |       809 | 2019-03-21   |     0.3017 |     0.6193 | {"max_depth": 5}                             |
+|         1 | mascarado | Random Forest (sem limite de profundidade)   |       3234 |       809 | 2019-03-21   |     0.6286 |     0.7491 | {"min_samples_leaf": 1}                      |
+|         1 | mascarado | XGBoost                                      |       3234 |       809 | 2019-03-21   |     0.6596 |     0.7441 | {"learning_rate": 0.3, "max_depth": 3}       |
+|         1 | mascarado | Regressão logística                          |       3234 |       809 | 2019-03-21   |     0.6517 |     0.7108 | {"C": 10, "class_weight": "balanced"}        |
+|         1 | mascarado | MLP (1 camada oculta)                        |       3234 |       809 | 2019-03-21   |     0.6519 |     0.7379 | {"alpha": 0.0001}                            |
+|         3 | original  | Classe majoritária                           |       3234 |       809 | 2019-03-21   |     0.3753 |     0.6007 | {}                                           |
+|         3 | original  | Gaussian NB                                  |       3234 |       809 | 2019-03-21   |     0.5771 |     0.5773 | {}                                           |
+|         3 | original  | Árvore de decisão                            |       3234 |       809 | 2019-03-21   |     0.734  |     0.7454 | {"max_depth": null, "min_samples_split": 10} |
+|         3 | original  | SVM (RBF)                                    |       3234 |       809 | 2019-03-21   |     0.797  |     0.8072 | {"C": 10, "gamma": 0.1}                      |
+|         3 | original  | Random Forest (prof. máx. 5, como no artigo) |       3234 |       809 | 2019-03-21   |     0.5314 |     0.665  | {"max_depth": 5}                             |
+|         3 | original  | Random Forest (sem limite de profundidade)   |       3234 |       809 | 2019-03-21   |     0.8194 |     0.8319 | {"min_samples_leaf": 1}                      |
+|         3 | original  | XGBoost                                      |       3234 |       809 | 2019-03-21   |     0.8191 |     0.8294 | {"learning_rate": 0.1, "max_depth": 6}       |
+|         3 | original  | Regressão logística                          |       3234 |       809 | 2019-03-21   |     0.8071 |     0.8133 | {"C": 10, "class_weight": "balanced"}        |
+|         3 | original  | MLP (1 camada oculta)                        |       3234 |       809 | 2019-03-21   |     0.7943 |     0.801  | {"alpha": 0.01}                              |
+|         3 | mascarado | Classe majoritária                           |       3234 |       809 | 2019-03-21   |     0.3753 |     0.6007 | {}                                           |
+|         3 | mascarado | Gaussian NB                                  |       3234 |       809 | 2019-03-21   |     0.5771 |     0.5773 | {}                                           |
+|         3 | mascarado | Árvore de decisão                            |       3234 |       809 | 2019-03-21   |     0.7014 |     0.7132 | {"max_depth": null, "min_samples_split": 10} |
+|         3 | mascarado | SVM (RBF)                                    |       3234 |       809 | 2019-03-21   |     0.7576 |     0.7689 | {"C": 10, "gamma": 0.1}                      |
+|         3 | mascarado | Random Forest (prof. máx. 5, como no artigo) |       3234 |       809 | 2019-03-21   |     0.5227 |     0.6601 | {"max_depth": 5}                             |
+|         3 | mascarado | Random Forest (sem limite de profundidade)   |       3234 |       809 | 2019-03-21   |     0.7866 |     0.801  | {"min_samples_leaf": 1}                      |
+|         3 | mascarado | XGBoost                                      |       3234 |       809 | 2019-03-21   |     0.7676 |     0.7812 | {"learning_rate": 0.1, "max_depth": 6}       |
+|         3 | mascarado | Regressão logística                          |       3234 |       809 | 2019-03-21   |     0.765  |     0.7726 | {"C": 10, "class_weight": "balanced"}        |
+|         3 | mascarado | MLP (1 camada oculta)                        |       3234 |       809 | 2019-03-21   |     0.7755 |     0.7862 | {"alpha": 0.01}                              |
 
 ## Curva de aprendizado
 

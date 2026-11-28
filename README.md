@@ -58,7 +58,8 @@ arquivos de `resultados/` antes.
    usando os mesmos hiperparâmetros do texto original.
 6. **Extras**: termos de maior peso na regressão logística (com e sem máscara), curva de aprendizado no
    cenário 1 (frações de 5% a 100% do treino), validação temporal (treino nos 80% mais antigos, teste nos
-   20% mais recentes) e comparação do stemmer Porter com o RSLP e com nenhum stemmer.
+   20% mais recentes, com a busca em grade refeita só dentro dos 80% de treino) e comparação do stemmer
+   Porter com o RSLP e com nenhum stemmer.
 
 ## Arquivos de saída
 
@@ -69,7 +70,7 @@ arquivos de `resultados/` antes.
 | `resultados/expressoes_resultado.csv` | frequência de cada expressão de resultado e a distribuição de rótulos nos textos em que ela aparece |
 | `resultados/termos_mais_importantes.csv` | 15 termos de maior peso por classe na regressão logística, com e sem máscara |
 | `resultados/curva_aprendizado.csv` | F1 macro por fração do treino para regressão logística, SVM e Random Forest |
-| `resultados/validacao_temporal.csv` | F1 e acurácia na divisão por data, cenários 1 e 3, com e sem máscara |
+| `resultados/validacao_temporal.csv` | F1 e acurácia na divisão por data, cenários 1 e 3, com e sem máscara, e os hiperparâmetros escolhidos no treino |
 | `resultados/preprocessamento.csv` | Porter, RSLP e sem stemmer, com tamanho do vocabulário e F1 |
 | `resultados/estatisticas_base.json` | tamanho da base, distribuição das classes, palavras por texto, datas e versões das bibliotecas |
 | `resultados/tabelas_resumo.md` | tudo acima em tabelas, já comparado com os valores do artigo |
